@@ -1,270 +1,2016 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2027 MSM Success Extravaganza | Success Is A Choice</title>
-  <meta name="description" content="Join the 2027 MSM Success Extravaganza on 16 January 2027 in Maseru, Lesotho. Featuring Mohau P Mosoeunyane, Percy Singo, Phakiso Moleko, Maitumeleng Fokothi, Thapelo Jonas and more. Early Bird tickets are sold out.">
-  <meta name="theme-color" content="#0B3D2E">
-  <style>
-    :root { --green:#0B3D2E; --green2:#7CB342; --pale:#A8D08D; --gold:#D9AD50; --ink:#10251D; --cream:#f6f7f2; --white:#fff; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:#17231d; background:var(--cream); line-height:1.6; }
-    a { color:inherit; }
-    .container { width:min(1120px,92%); margin:auto; }
-    header { background:var(--green); color:white; position:sticky; top:0; z-index:30; box-shadow:0 3px 14px #0002; }
-    .nav { min-height:72px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
-    .brand { font-weight:900; letter-spacing:.5px; color:white; text-decoration:none; font-size:1.05rem; }
-    .brand span { color:var(--gold); }
-    nav { display:flex; gap:18px; flex-wrap:wrap; align-items:center; }
-    nav a { text-decoration:none; font-size:.9rem; color:#fff; opacity:.94; }
-    nav a:hover { color:var(--gold); }
-    .menu-toggle { display:none; background:transparent; border:1px solid #ffffff66; color:white; border-radius:6px; padding:8px 12px; }
-    .hero { min-height:590px; display:grid; place-items:center; text-align:center; color:white; background:linear-gradient(120deg,rgba(4,25,17,.93),rgba(11,61,46,.82)),url('images/success-extravaganza.jpg') center/cover; padding:72px 18px; }
-    .hero-content { max-width:900px; }
-    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:3px; font-weight:800; font-size:.85rem; }
-    .sold-out-banner { display:inline-block; background:var(--gold); color:var(--ink); padding:12px 22px; margin:14px 0 20px; border-radius:6px; font-weight:900; font-size:14px; letter-spacing:1px; box-shadow:0 5px 20px #0003; }
-    h1 { font-size:clamp(2.3rem,6vw,5rem); line-height:1.08; margin:12px 0; font-weight:900; }
-    h1 .gold { color:var(--gold); }
-    .hero p { font-size:clamp(1rem,2vw,1.25rem); max-width:760px; margin:18px auto; }
-    .hero-meta { display:flex; justify-content:center; gap:24px; flex-wrap:wrap; margin:28px 0; font-weight:700; }
-    .btn { display:inline-block; text-decoration:none; border:0; border-radius:7px; padding:13px 22px; font-weight:800; cursor:pointer; transition:.2s; }
-    .btn-gold { background:var(--gold); color:var(--ink); }
-    .btn-green { background:var(--green); color:white; }
-    .btn-outline { border:1px solid white; color:white; background:transparent; }
-    .btn:hover { transform:translateY(-2px); filter:brightness(1.05); }
-    section { padding:70px 0; }
-    .section-heading { text-align:center; max-width:760px; margin:0 auto 36px; }
-    .section-heading .eyebrow { color:var(--green2); }
-    .section-heading h2 { color:var(--green); font-size:clamp(1.8rem,4vw,2.8rem); margin:8px 0; line-height:1.2; }
-    .section-heading p { margin:12px 0 0; }
-    .about-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:28px; align-items:center; }
-    .about-card,.info-card,.ticket-card,.sponsor-card,.speaker-card { background:white; border-radius:14px; box-shadow:0 8px 28px #0b3d2e0d; }
-    .about-card { padding:28px; }
-    .about-visual { min-height:300px; border-radius:14px; background:linear-gradient(140deg,var(--green),#164f39); color:white; display:grid; place-items:center; text-align:center; padding:30px; }
-    .about-visual strong { display:block; font-size:clamp(2rem,5vw,3.5rem); color:var(--gold); line-height:1.1; }
-    .about-visual span { letter-spacing:2px; font-weight:700; }
-    .countdown { background:var(--green); color:white; padding:36px 0; }
-    .countdown h2 { text-align:center; color:var(--gold); margin:0 0 22px; }
-    .count-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; max-width:680px; margin:auto; }
-    .count-box { text-align:center; background:#ffffff12; border:1px solid #ffffff26; padding:17px 8px; border-radius:10px; }
-    .count-box strong { display:block; font-size:clamp(1.7rem,4vw,2.6rem); color:var(--gold); line-height:1.1; }
-    .count-box span { text-transform:uppercase; font-size:.75rem; letter-spacing:1px; }
-    .speakers-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:22px; }
-    .speaker-card { overflow:hidden; display:grid; grid-template-columns:180px 1fr; }
-    .speaker-photo { min-height:250px; background:#e6ebdf; position:relative; display:grid; place-items:center; overflow:hidden; }
-    .speaker-photo img { width:100%; height:100%; object-fit:cover; position:absolute; inset:0; }
-    .speaker-placeholder { width:100%; height:100%; min-height:250px; display:grid; place-items:center; background:linear-gradient(145deg,var(--green),#326a43); color:var(--gold); font-size:3.2rem; font-weight:900; }
-    .placeholder-label { position:absolute; bottom:10px; left:10px; right:10px; color:white; font-size:.65rem; font-weight:800; letter-spacing:1px; text-align:center; text-shadow:0 2px 4px #000; }
-    .speaker-info { padding:22px; }
-    .speaker-info h3 { color:var(--green); margin:0 0 4px; font-size:1.35rem; }
-    .speaker-title { color:#6b776e; font-weight:800; font-size:.78rem; text-transform:uppercase; letter-spacing:.6px; }
-    .speaker-divider { width:48px; height:3px; background:var(--gold); margin:12px 0; }
-    .speaker-bio { font-size:.94rem; margin:0; }
-    .loading-banner { margin:32px auto 0; max-width:850px; text-align:center; border:2px dashed var(--gold); border-radius:12px; padding:24px; color:var(--green); background:#fff; }
-    .speaker-card.thapelo-profile { grid-column:1/-1; grid-template-columns:230px 1fr; }
-    .thapelo-profile .speaker-photo { min-height:100%; }
-    .profile-subtitle { color:#526158; font-weight:700; margin:6px 0 14px; }
-    .profile-section-title { color:var(--green); font-size:1rem; margin:18px 0 8px; }
-    .expertise-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 18px; padding-left:20px; margin:8px 0; }
-    .profile-links { margin-top:14px; display:flex; gap:12px; flex-wrap:wrap; }
-    .profile-links a { color:var(--green); font-weight:800; }
-    @media(max-width:650px) { .speaker-card.thapelo-profile { grid-template-columns:1fr; } .expertise-grid { grid-template-columns:1fr; } }
-    .loading-banner h3 { margin:0 0 8px; }
-    .tickets { background:#edf2e8; }
-    .ticket-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; align-items:stretch; }
-    .ticket-card { padding:24px; border:1px solid #dce5d7; }
-    .ticket-card.featured { border:2px solid var(--gold); }
-    .ticket-card h3 { color:var(--green); margin:0; }
-    .ticket-price { font-size:2rem; color:var(--green); font-weight:900; margin:12px 0; }
-    .ticket-card ul { padding-left:20px; }
-    .ticket-card .btn { width:100%; text-align:center; margin-top:10px; }
-    .sold-out-small { color:#9b5a00; font-weight:900; background:#fff2d6; padding:8px 12px; display:inline-block; border-radius:5px; margin:6px 0 14px; }
-    .ticket-note { text-align:center; margin:24px auto 0; max-width:800px; font-size:.9rem; }
-    .registration { background:white; }
-    .register-layout { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:start; }
-    .info-card { padding:26px; }
-    form label { display:block; font-weight:700; margin:12px 0 6px; }
-    form input,form select,form textarea { width:100%; padding:12px; border:1px solid #cbd6cb; border-radius:6px; font:inherit; background:white; }
-    form textarea { min-height:100px; resize:vertical; }
-    form .btn { margin-top:18px; width:100%; }
-    .form-note { font-size:.82rem; color:#66756a; }
-    .sponsor { background:#f1f4ec; }
-    .sponsor-grid { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
-    .sponsor-card { padding:26px; border:1px solid #dbe3d6; }
-    .sponsor-card h3 { color:var(--green); margin-top:0; }
-    .sponsor-price { font-size:1.9rem; font-weight:900; color:var(--green); }
-    .sponsor-card ul { padding-left:20px; }
-    .venue-box { text-align:center; background:var(--green); color:white; border-radius:14px; padding:35px; }
-    .venue-box h2 { color:var(--gold); margin-top:0; }
-    .venue-box p { margin:8px 0; }
-    footer { background:#071d14; color:#d9e3db; padding:34px 0; text-align:center; }
-    footer a { color:var(--gold); }
-    .footer-links { display:flex; justify-content:center; gap:18px; flex-wrap:wrap; margin:16px 0; }
-    .whatsapp-float { position:fixed; bottom:20px; right:20px; z-index:50; background:#25D366; color:#073b20; font-weight:900; text-decoration:none; padding:13px 17px; border-radius:50px; box-shadow:0 5px 18px #0003; }
-    @media(max-width:900px) { .speakers-grid {grid-template-columns:1fr;} .ticket-grid {grid-template-columns:1fr 1fr;} .about-grid,.register-layout {grid-template-columns:1fr;} }
-    @media(max-width:650px) {
-      .nav {padding:12px 0; flex-wrap:wrap;} .menu-toggle {display:block;} nav {display:none; width:100%; flex-direction:column; align-items:flex-start; padding:8px 0 12px;} nav.open {display:flex;}
-      .hero {min-height:520px;} .hero-meta {gap:10px; flex-direction:column;} .count-grid {grid-template-columns:repeat(2,1fr);} .ticket-grid,.sponsor-grid {grid-template-columns:1fr;}
-      .speaker-card {grid-template-columns:1fr;} .speaker-photo {min-height:220px;} .speaker-placeholder {min-height:220px;}
-      .sold-out-banner {font-size:12px; padding:10px 15px;} section {padding:52px 0;}
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>2027 MSM Success Extravaganza | Success Is a Choice</title>
+
+<meta name="description" content="Join the 2027 MSM Success Extravaganza on 16 January 2027 in Maseru, Lesotho. Early Bird tickets are sold out. Meet our speakers and register for Normal or VIP tickets.">
+
+<meta name="theme-color" content="#0B3D2E">
+
+<style>
+:root {
+  --green: #0B3D2E;
+  --green2: #7CB342;
+  --pale: #A8D08D;
+  --gold: #D9AD50;
+  --ink: #10251D;
+  --cream: #f6f7f2;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #17231d;
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: auto;
+}
+
+/* NAVIGATION */
+header {
+  background: var(--green);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  box-shadow: 0 3px 14px #0002;
+}
+
+.nav {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.brand {
+  font-weight: 900;
+  letter-spacing: .5px;
+  color: white;
+  text-decoration: none;
+  font-size: 1.05rem;
+}
+
+.brand span {
+  color: var(--gold);
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: .9rem;
+  color: #fff;
+  opacity: .94;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid #ffffff66;
+  color: white;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  min-height: 590px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(120deg, rgba(4,25,17,.93), rgba(11,61,46,.82)),
+    url('images/success-extravaganza.jpg') center/cover;
+  padding: 72px 18px;
+}
+
+.hero-content {
+  max-width: 900px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 800;
+  font-size: .85rem;
+}
+
+.sold-out-banner {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--ink);
+  padding: 12px 22px;
+  margin: 14px 0 20px;
+  border-radius: 6px;
+  font-weight: 900;
+  font-size: 14px;
+  letter-spacing: 1px;
+  box-shadow: 0 5px 20px #0003;
+}
+
+h1 {
+  font-size: clamp(2.3rem, 6vw, 5rem);
+  line-height: 1.08;
+  margin: 12px 0;
+  font-weight: 900;
+}
+
+h1 .gold {
+  color: var(--gold);
+}
+
+.hero p {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  max-width: 760px;
+  margin: 18px auto;
+}
+
+.hero-meta {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin: 28px 0;
+  font-weight: 700;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  border: 0;
+  border-radius: 7px;
+  padding: 13px 22px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.btn-green {
+  background: var(--green);
+  color: white;
+}
+
+.btn-outline {
+  border: 1px solid white;
+  color: white;
+  background: transparent;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+/* GENERAL SECTIONS */
+section {
+  padding: 70px 0;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 36px;
+}
+
+.section-heading .eyebrow {
+  color: var(--green2);
+}
+
+.section-heading h2 {
+  color: var(--green);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  margin: 8px 0;
+  line-height: 1.2;
+}
+
+.section-heading p {
+  margin: 12px 0 0;
+}
+
+/* ABOUT */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.about-card,
+.info-card,
+.ticket-card,
+.sponsor-card,
+.speaker-card {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px #0b3d2e0d;
+}
+
+.about-card {
+  padding: 28px;
+}
+
+.about-visual {
+  min-height: 300px;
+  border-radius: 14px;
+  background: linear-gradient(140deg, var(--green), #164f39);
+  color: white;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.about-visual strong {
+  display: block;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: var(--gold);
+  line-height: 1.1;
+}
+
+.about-visual span {
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+/* COUNTDOWN */
+.countdown {
+  background: var(--green);
+  color: white;
+  padding: 36px 0;
+}
+
+.countdown h2 {
+  text-align: center;
+  color: var(--gold);
+  margin: 0 0 22px;
+}
+
+.count-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  max-width: 680px;
+  margin: auto;
+}
+
+.count-box {
+  text-align: center;
+  background: #ffffff12;
+  border: 1px solid #ffffff26;
+  padding: 17px 8px;
+  border-radius: 10px;
+}
+
+.count-box strong {
+  display: block;
+  font-size: clamp(1.7rem, 4vw, 2.6rem);
+  color: var(--gold);
+  line-height: 1.1;
+}
+
+.count-box span {
+  text-transform: uppercase;
+  font-size: .75rem;
+  letter-spacing: 1px;
+}
+
+/* SPEAKERS */
+.speakers-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.speaker-card {
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+}
+
+.speaker-photo {
+  min-height: 250px;
+  background: #e6ebdf;
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.speaker-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 250px;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: block;
+}
+
+.speaker-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 250px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, var(--green), #326a43);
+  color: var(--gold);
+  font-size: 3.2rem;
+  font-weight: 900;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.placeholder-label {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+  color: white;
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-align: center;
+  text-shadow: 0 2px 4px #000;
+  z-index: 3;
+}
+
+.speaker-info {
+  padding: 22px;
+}
+
+.speaker-info h3 {
+  color: var(--green);
+  margin: 0 0 4px;
+  font-size: 1.35rem;
+}
+
+.speaker-title {
+  color: #6b776e;
+  font-weight: 800;
+  font-size: .78rem;
+  text-transform: uppercase;
+  letter-spacing: .6px;
+}
+
+.speaker-divider {
+  width: 48px;
+  height: 3px;
+  background: var(--gold);
+  margin: 12px 0;
+}
+
+.speaker-bio {
+  font-size: .94rem;
+  margin: 0 0 14px;
+}
+
+/* COACH TJ FEATURED PROFILE */
+.speaker-card.thapelo-profile {
+  grid-column: 1 / -1;
+  grid-template-columns: 300px 1fr;
+}
+
+.thapelo-profile .speaker-photo {
+  min-height: 100%;
+  background: #e6ebdf;
+}
+
+.thapelo-profile .speaker-photo img {
+  min-height: 100%;
+  object-position: center top;
+}
+
+.thapelo-profile .speaker-placeholder {
+  min-height: 100%;
+}
+
+.profile-subtitle {
+  color: #526158;
+  font-weight: 700;
+  margin: 6px 0 14px;
+}
+
+.profile-section-title {
+  color: var(--green);
+  font-size: 1rem;
+  margin: 18px 0 8px;
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 18px;
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+.profile-links {
+  margin-top: 14px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.profile-links a {
+  color: var(--green);
+  font-weight: 800;
+}
+
+.loading-banner {
+  margin: 32px auto 0;
+  max-width: 850px;
+  text-align: center;
+  border: 2px dashed var(--gold);
+  border-radius: 12px;
+  padding: 24px;
+  color: var(--green);
+  background: #fff;
+}
+
+.loading-banner h3 {
+  margin: 0 0 8px;
+}
+
+/* TICKETS */
+.tickets {
+  background: #edf2e8;
+}
+
+.ticket-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  align-items: stretch;
+}
+
+.ticket-card {
+  padding: 24px;
+  border: 1px solid #dce5d7;
+}
+
+.ticket-card.featured {
+  border: 2px solid var(--gold);
+}
+
+.ticket-card h3 {
+  color: var(--green);
+  margin: 0;
+}
+
+.ticket-price {
+  font-size: 2rem;
+  color: var(--green);
+  font-weight: 900;
+  margin: 12px 0;
+}
+
+.ticket-card ul {
+  padding-left: 20px;
+}
+
+.ticket-card .btn {
+  width: 100%;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.sold-out-small {
+  color: #9b5a00;
+  font-weight: 900;
+  background: #fff2d6;
+  padding: 8px 12px;
+  display: inline-block;
+  border-radius: 5px;
+  margin: 6px 0 14px;
+}
+
+.ticket-note {
+  text-align: center;
+  margin: 24px auto 0;
+  max-width: 800px;
+  font-size: .9rem;
+}
+
+/* REGISTRATION */
+.registration {
+  background: white;
+}
+
+.register-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.info-card {
+  padding: 26px;
+}
+
+form label {
+  display: block;
+  font-weight: 700;
+  margin: 12px 0 6px;
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd6cb;
+  border-radius: 6px;
+  font: inherit;
+  background: white;
+}
+
+form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+form .btn {
+  margin-top: 18px;
+  width: 100%;
+}
+
+.form-note {
+  font-size: .82rem;
+  color: #66756a;
+}
+
+/* SPONSORSHIP */
+.sponsor {
+  background: #f1f4ec;
+}
+
+.sponsor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.sponsor-card {
+  padding: 26px;
+  border: 1px solid #dbe3d6;
+}
+
+.sponsor-card h3 {
+  color: var(--green);
+  margin-top: 0;
+}
+
+.sponsor-price {
+  font-size: 1.9rem;
+  font-weight: 900;
+  color: var(--green);
+}
+
+.sponsor-card ul {
+  padding-left: 20px;
+}
+
+/* VENUE */
+.venue-box {
+  text-align: center;
+  background: var(--green);
+  color: white;
+  border-radius: 14px;
+  padding: 35px;
+}
+
+.venue-box h2 {
+  color: var(--gold);
+  margin-top: 0;
+}
+
+.venue-box p {
+  margin: 8px 0;
+}
+
+/* FOOTER */
+footer {
+  background: #071d14;
+  color: #d9e3db;
+  padding: 34px 0;
+  text-align: center;
+}
+
+footer a {
+  color: var(--gold);
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+
+/* FLOATING WHATSAPP */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 50;
+  background: #25D366;
+  color: #073b20;
+  font-weight: 900;
+  text-decoration: none;
+  padding: 13px 17px;
+  border-radius: 50px;
+  box-shadow: 0 5px 18px #0003;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px) {
+  .speakers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ticket-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-grid,
+  .register-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .speaker-card.thapelo-profile {
+    grid-template-columns: 250px 1fr;
+  }
+}
+
+@media(max-width:650px) {
+  .nav {
+    padding: 12px 0;
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 8px 0 12px;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 520px;
+  }
+
+  .hero-meta {
+    gap: 10px;
+    flex-direction: column;
+  }
+
+  .count-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ticket-grid,
+  .sponsor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .speaker-card {
+    grid-template-columns: 1fr;
+  }
+
+  .speaker-photo {
+    min-height: 260px;
+  }
+
+  .speaker-photo img {
+    min-height: 260px;
+  }
+
+  .speaker-placeholder {
+    min-height: 260px;
+  }
+
+  .speaker-card.thapelo-profile {
+    grid-template-columns: 1fr;
+  }
+
+  .thapelo-profile .speaker-photo {
+    min-height: 320px;
+  }
+
+  .thapelo-profile .speaker-photo img {
+    min-height: 320px;
+  }
+
+  .thapelo-profile .speaker-placeholder {
+    min-height: 320px;
+  }
+
+  .expertise-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sold-out-banner {
+    font-size: 12px;
+    padding: 10px 15px;
+  }
+
+  section {
+    padding: 52px 0;
+  }
+}
+</style>
 </head>
+
 <body>
+
 <header>
   <div class="container nav">
-    <a class="brand" href="#home">MSM <span>SUCCESS EXTRAVAGANZA</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">Menu ☰</button>
+
+    <a class="brand" href="#home">
+      MSM <span>SUCCESS EXTRAVAGANZA</span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="Toggle navigation"
+    >
+      Menu ☰
+    </button>
+
     <nav id="mainNav">
-      <a href="#about">About</a><a href="#speakers">Speakers</a><a href="#tickets">Tickets</a><a href="#register">Register</a><a href="#sponsorship">Sponsorship</a>
+      <a href="#about">About</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#tickets">Tickets</a>
+      <a href="#register">Register</a>
+      <a href="#sponsorship">Sponsorship</a>
     </nav>
+
   </div>
 </header>
 
 <main>
-  <section class="hero" id="home">
-    <div class="hero-content">
-      <div class="eyebrow">MSM Training Company & Counselling Services presents</div>
-      <div class="sold-out-banner">EARLY BIRD TICKETS SOLD OUT!</div>
-      <h1>2027 <span class="gold">SUCCESS</span><br>EXTRAVAGANZA</h1>
-      <p>A powerful gathering for people who are ready to grow, think differently, unlock potential and take intentional steps toward success.</p>
-      <div class="hero-meta"><span>📅 16 JANUARY 2027</span><span>🕗 08:00 – 18:00</span><span>📍 MASERU, LESOTHO</span></div>
-      <a class="btn btn-gold" href="#register">REGISTER YOUR PLACE</a>
-      <a class="btn btn-outline" href="#speakers">MEET THE SPEAKERS</a>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+
+    <div class="eyebrow">
+      MSM Training Company & Counselling Services Presents
     </div>
-  </section>
+
+    <div class="sold-out-banner">
+      EARLY BIRD TICKETS SOLD OUT!
+    </div>
+
+    <h1>
+      2027 <span class="gold">SUCCESS</span><br>
+      EXTRAVAGANZA
+    </h1>
+
+    <p>
+      A powerful gathering for people who are ready to grow, think differently,
+      unlock potential and take intentional steps toward success.
+    </p>
+
+    <div class="hero-meta">
+      <span>📅 16 JANUARY 2027</span>
+      <span>🕗 08:00 – 18:00</span>
+      <span>📍 MASERU, LESOTHO</span>
+    </div>
+
+    <a class="btn btn-gold" href="#register">
+      REGISTER YOUR PLACE
+    </a>
+
+    <a class="btn btn-outline" href="#speakers">
+      MEET THE SPEAKERS
+    </a>
+
+  </div>
+</section>
 
 
-  <section id="about">
-    <div class="container">
-      <div class="section-heading"><div class="eyebrow">A day that can shift your perspective</div><h2>SUCCESS IS A CHOICE!</h2><p>Be part of a day of inspiration, learning, connection and practical conversations about building a successful life.</p></div>
-      <div class="about-grid">
-        <div class="about-card"><h3>Make the decision to grow</h3><p>The MSM Success Extravaganza brings together speakers, leaders, entrepreneurs and individuals committed to personal development and purposeful progress.</p><p>Expect thought-provoking insights, empowering conversations, networking opportunities and an atmosphere that encourages you to take action on your goals.</p><p><strong>Come ready to learn, connect and choose success.</strong></p></div>
-        <div class="about-visual"><div><strong>SUCCESS<br>IS A CHOICE!</strong><br><span>16 JANUARY 2027 · MASERU</span></div></div>
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">A day that can shift your perspective</div>
+      <h2>SUCCESS IS A CHOICE!</h2>
+
+      <p>
+        Be part of a day of inspiration, learning, connection and practical
+        conversations about building a successful life.
+      </p>
+    </div>
+
+    <div class="about-grid">
+
+      <div class="about-card">
+        <h3>Make the decision to grow</h3>
+
+        <p>
+          The MSM Success Extravaganza brings together speakers, leaders,
+          entrepreneurs and individuals committed to personal development
+          and purposeful progress.
+        </p>
+
+        <p>
+          Expect thought-provoking insights, empowering conversations,
+          networking opportunities and an atmosphere that encourages you
+          to take action on your goals.
+        </p>
+
+        <p>
+          <strong>Come ready to learn, connect and choose success.</strong>
+        </p>
       </div>
+
+      <div class="about-visual">
+        <div>
+          <strong>SUCCESS<br>IS A CHOICE!</strong>
+          <br>
+          <span>16 JANUARY 2027 · MASERU</span>
+        </div>
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="countdown" aria-label="Event countdown"><div class="container"><h2>COUNTDOWN TO EXTRAVAGANZA</h2><div class="count-grid"><div class="count-box"><strong id="days">--</strong><span>Days</span></div><div class="count-box"><strong id="hours">--</strong><span>Hours</span></div><div class="count-box"><strong id="minutes">--</strong><span>Minutes</span></div><div class="count-box"><strong id="seconds">--</strong><span>Seconds</span></div></div></div></section>
 
-  <section id="speakers">
-    <div class="container">
-      <div class="section-heading"><div class="eyebrow">Learn from voices of experience</div><h2>MEET OUR SPEAKERS</h2><p>We are bringing together an inspiring lineup of speakers for the 2027 Success Extravaganza.</p></div>
-      <div class="speakers-grid">
-        <!-- Percy Singo: replace image path if the supplied asset differs -->
-        <article class="speaker-card"><div class="speaker-photo"><img src="images/percy-singo.jpg" alt="Percy Singo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="speaker-placeholder" style="display:none">PS</div></div><div class="speaker-info"><h3>Percy Singo</h3><p class="speaker-title">Featured Speaker</p><div class="speaker-divider"></div><p class="speaker-bio">Join Percy Singo at the Success Extravaganza as part of a dynamic lineup of voices sharing insights and inspiration to support growth, development and success.</p></div></article>
-        <!-- Mohau P Mosoeunyane -->
-        <article class="speaker-card"><div class="speaker-photo"><img src="images/mohau.png" alt="Mohau P Mosoeunyane" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="speaker-placeholder" style="display:none">MP</div></div><div class="speaker-info"><h3>Mohau P. Mosoeunyane</h3><p class="speaker-title">Founder & Host · MSM Training Company</p><div class="speaker-divider"></div><p class="speaker-bio">Founder of MSM Training Company and host of the Success Extravaganza, Mohau P. Mosoeunyane brings a passion for motivation, development, empowerment and helping people make success a choice.</p></div></article>
-        <!-- Phakiso Moleko -->
-        <article class="speaker-card"><div class="speaker-photo"><div class="speaker-placeholder">PM</div><div class="placeholder-label">PHOTO TO BE ADDED</div></div><div class="speaker-info"><h3>Phakiso Moleko</h3><p class="speaker-title">Featured Speaker</p><div class="speaker-divider"></div><p class="speaker-bio">Phakiso Moleko joins the 2027 Success Extravaganza speaker lineup. Speaker profile and presentation details will be shared as they are confirmed.</p></div></article>
-        <!-- Maitumeleng Fokothi -->
-        <article class="speaker-card"><div class="speaker-photo"><div class="speaker-placeholder">MF</div><div class="placeholder-label">PHOTO TO BE ADDED</div></div><div class="speaker-info"><h3>Maitumeleng Fokothi</h3><p class="speaker-title">Speaker · Surviving the Business World</p><div class="speaker-divider"></div><p class="speaker-bio">Maitumeleng Fokothi will share insights under the topic <strong>“Surviving the Business World.”</strong> Join this session for perspectives and lessons on navigating the business environment.</p></div></article>
-        <!-- Featured speaker profile: Coach TJ -->
-        <article class="speaker-card thapelo-profile">
-          <div class="speaker-photo">
-            <div class="speaker-placeholder">TJ</div>
-            <div class="placeholder-label">COACH TJ · FEATURED SPEAKER</div>
+<!-- COUNTDOWN -->
+<section class="countdown" aria-label="Event countdown">
+  <div class="container">
+
+    <h2>COUNTDOWN TO EXTRAVAGANZA</h2>
+
+    <div class="count-grid">
+
+      <div class="count-box">
+        <strong id="days">--</strong>
+        <span>Days</span>
+      </div>
+
+      <div class="count-box">
+        <strong id="hours">--</strong>
+        <span>Hours</span>
+      </div>
+
+      <div class="count-box">
+        <strong id="minutes">--</strong>
+        <span>Minutes</span>
+      </div>
+
+      <div class="count-box">
+        <strong id="seconds">--</strong>
+        <span>Seconds</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SPEAKERS -->
+<section id="speakers">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Learn from voices of experience</div>
+
+      <h2>MEET OUR SPEAKERS</h2>
+
+      <p>
+        We are bringing together an inspiring lineup of speakers for the
+        2027 Success Extravaganza.
+      </p>
+    </div>
+
+    <div class="speakers-grid">
+
+      <!-- PERCY SINGO -->
+      <article class="speaker-card">
+
+        <div class="speaker-photo">
+
+          <!-- Change the filename below to Percy’s original photo filename -->
+          <img
+            src="images/percy-singo.jpeg"
+            alt="Percy Singo"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"
+          >
+
+          <div class="speaker-placeholder" style="display:none;">
+            PS
           </div>
-          <div class="speaker-info">
-            <h3>Thapelo Jonas (Coach TJ)</h3>
-            <p class="speaker-title">Corporate Executive · Internationally Certified Life Coach · Motivational Speaker · Entrepreneur · Author · Pastor</p>
-            <div class="speaker-divider"></div>
-            <p class="speaker-bio"><strong>Thapelo Jonas, popularly known as Coach TJ,</strong> is a South African corporate executive, internationally certified life coach, motivational speaker, entrepreneur, author and pastor with a passion for human capital development, financial empowerment and leadership excellence.</p>
-            <p class="speaker-bio">He holds a Bachelor of Commerce degree in Marketing and a Bachelor of Commerce Honours degree in Business Management from the University of the Free State. He is also an internationally certified Life Coach, with training in Neuro-Linguistic Programming (NLP).</p>
-            <p class="speaker-bio">Thapelo serves as the Human Resources and Marketing Director of Conquest Paper (Pty) Ltd, a South African business with an annual turnover of approximately R90 million. He has held a directorship position for over a decade, gaining extensive experience in strategic management, organisational leadership, human resource development and business growth.</p>
-            <p class="speaker-bio">In 2020, he founded <strong>Made to WIN Academy</strong>, a personal development and mentorship institution committed to equipping individuals with practical tools for financial intelligence, entrepreneurship, leadership, personal effectiveness and wealth creation. In 2026 alone, more than 140 individuals participated in the Academy's programmes.</p>
-            <p class="speaker-bio">As an entrepreneur and property investor, Thapelo has strategically invested in student accommodation. Together with his family, he has built a real estate portfolio valued at approximately R6 million, reflecting his practical understanding of asset acquisition, financial leverage and long-term wealth creation.</p>
-            <p class="speaker-bio">He advocates multiple streams of income, financial independence and generational wealth. His teachings make complex financial and business concepts accessible through practical strategies. He is the author of <strong><em>Made to WIN – 9 Irrefutable Laws to Win the Money Game.</em></strong></p>
-            <p class="speaker-bio">His media experience includes five years as a motivational contributor on Lesedi FM's <em>Thakgoha Breakfast Show</em>, where he became popularly known as “Ntata Bashanyana”. He also contributes to financial education through Lesedi FM's Market Watch feature. With a combined following of approximately 250,000 across Facebook and TikTok, he educates, inspires and challenges audiences to pursue intentional living and holistic success.</p>
-            <p class="speaker-bio">His philosophy of success goes beyond financial accumulation: true wealth includes financial prosperity, physical well-being, strong family relationships, spiritual growth and purposeful living. His mission is to equip people with the knowledge, mindset and practical strategies to transform their lives and build lasting legacies. He is also the founder and Senior Pastor of <strong>Expansion Life Ministries</strong>, a husband and father of two boys.</p>
-            <h4 class="profile-section-title">Areas of Expertise</h4>
-            <ul class="expertise-grid">
-              <li>Personal development and peak performance</li><li>Property investment and asset acquisition</li>
-              <li>Financial intelligence and wealth creation</li><li>Mindset transformation and personal discipline</li>
-              <li>Entrepreneurship and business strategy</li><li>Goal setting and strategic execution</li>
-              <li>Corporate leadership and organisational effectiveness</li><li>Holistic success and generational wealth</li>
-            </ul>
-            <div class="profile-links"><a href="https://www.thapelojonas.co.za" target="_blank" rel="noopener noreferrer">Visit ThapeloJonas.co.za</a><span><strong>Social Media:</strong> Coach TJ – Thapelo Jonas</span></div>
+
+          <div class="placeholder-label">
+            FEATURED SPEAKER
           </div>
-        </article>
-      </div>
-      <div class="loading-banner"><h3>THE SPEAKER LINEUP IS GROWING!</h3><p>Coach TJ (Thapelo Jonas) is part of our growing speaker lineup. More speakers and their profiles will be announced soon. Stay connected for updates!</p></div>
+
+        </div>
+
+        <div class="speaker-info">
+          <h3>Percy Singo</h3>
+
+          <p class="speaker-title">
+            Featured Speaker
+          </p>
+
+          <div class="speaker-divider"></div>
+
+          <p class="speaker-bio">
+            Join Percy Singo at the Success Extravaganza as part of a
+            dynamic lineup of voices sharing insights, inspiration and
+            valuable perspectives to support growth, development and success.
+          </p>
+        </div>
+
+      </article>
+
+
+      <!-- MOHAU P. MOSOEUNYANE -->
+      <article class="speaker-card">
+
+        <div class="speaker-photo">
+
+          <!-- Change this filename to Mohau's original photo filename -->
+          <img
+            src="images/mohau-mosoeunyane.jpeg"
+            alt="Mohau P. Mosoeunyane"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"
+          >
+
+          <div class="speaker-placeholder" style="display:none;">
+            MM
+          </div>
+
+          <div class="placeholder-label">
+            FOUNDER & HOST
+          </div>
+
+        </div>
+
+        <div class="speaker-info">
+          <h3>Mohau P. Mosoeunyane</h3>
+
+          <p class="speaker-title">
+            Founder & Host · MSM Training Company
+          </p>
+
+          <div class="speaker-divider"></div>
+
+          <p class="speaker-bio">
+            Founder of MSM Training Company and host of the Success
+            Extravaganza, Mohau P. Mosoeunyane brings a passion for
+            motivation, personal development, empowerment and helping
+            people make success a choice.
+          </p>
+        </div>
+
+      </article>
+
+
+      <!-- PHAKISO MOLEKO -->
+      <article class="speaker-card">
+
+        <div class="speaker-photo">
+
+          <!-- If you have Phakiso's image, place it in images and update the path -->
+          <img
+            src="images/phakiso-moleko.jpeg"
+            alt="Phakiso Moleko"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"
+          >
+
+          <div class="speaker-placeholder" style="display:none;">
+            PM
+          </div>
+
+          <div class="placeholder-label">
+            FEATURED SPEAKER
+          </div>
+
+        </div>
+
+        <div class="speaker-info">
+          <h3>Phakiso Moleko</h3>
+
+          <p class="speaker-title">
+            Featured Speaker
+          </p>
+
+          <div class="speaker-divider"></div>
+
+          <p class="speaker-bio">
+            Phakiso Moleko joins the 2027 Success Extravaganza speaker
+            lineup. More details about his profile and presentation
+            will be shared as they are confirmed.
+          </p>
+        </div>
+
+      </article>
+
+
+      <!-- MAITUMELENG FOKOTHI -->
+      <article class="speaker-card">
+
+        <div class="speaker-photo">
+
+          <!-- If you have her image, update the filename below -->
+          <img
+            src="images/maitumeleng-fokothi.jpeg"
+            alt="Maitumeleng Fokothi"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"
+          >
+
+          <div class="speaker-placeholder" style="display:none;">
+            MF
+          </div>
+
+          <div class="placeholder-label">
+            FEATURED SPEAKER
+          </div>
+
+        </div>
+
+        <div class="speaker-info">
+          <h3>Maitumeleng Fokothi</h3>
+
+          <p class="speaker-title">
+            Speaker · Surviving the Business World
+          </p>
+
+          <div class="speaker-divider"></div>
+
+          <p class="speaker-bio">
+            Maitumeleng Fokothi will share insights under the topic
+            <strong>“Surviving the Business World.”</strong>
+            Join this session for perspectives and lessons on navigating
+            the business environment.
+          </p>
+        </div>
+
+      </article>
+
+
+      <!-- THAPELO JONAS / COACH TJ -->
+      <article class="speaker-card thapelo-profile">
+
+        <div class="speaker-photo">
+
+          <!--
+            THAPELO'S PHOTO:
+            Save his photo inside the images folder as:
+            thapelo-jonas.jpg
+
+            If your photo is PNG, change this src to:
+            images/thapelo-jonas.png
+          -->
+
+          <img
+            id="thapeloPhoto"
+            src="images/TJ.jpeg"
+            alt="Thapelo Jonas, Coach TJ"
+            onerror="this.style.display='none';document.getElementById('thapeloPhotoPlaceholder').style.display='grid';"
+          >
+
+          <!-- Placeholder automatically appears if the photo is missing -->
+          <div
+            class="speaker-placeholder"
+            id="thapeloPhotoPlaceholder"
+            style="display:none;"
+          >
+            TJ
+          </div>
+
+          <div class="placeholder-label">
+            COACH TJ · FEATURED SPEAKER
+          </div>
+
+        </div>
+
+
+        <div class="speaker-info">
+
+          <h3>Thapelo Jonas (Coach TJ)</h3>
+
+          <p class="speaker-title">
+            Corporate Executive · Internationally Certified Life Coach ·
+            Motivational Speaker · Entrepreneur · Author · Pastor
+          </p>
+
+          <div class="speaker-divider"></div>
+
+
+          <p class="speaker-bio">
+            <strong>
+              Thapelo Jonas, popularly known as Coach TJ,
+            </strong>
+            is a South African corporate executive, internationally
+            certified life coach, motivational speaker, entrepreneur,
+            author and pastor with a passion for human capital
+            development, financial empowerment and leadership excellence.
+          </p>
+
+
+          <p class="speaker-bio">
+            He holds a Bachelor of Commerce degree in Marketing and
+            a Bachelor of Commerce Honours degree in Business Management
+            from the University of the Free State. He is also an
+            internationally certified Life Coach, with training in
+            Neuro-Linguistic Programming (NLP).
+          </p>
+
+
+          <p class="speaker-bio">
+            Thapelo serves as the Human Resources and Marketing Director
+            of Conquest Paper (Pty) Ltd, a South African business with an
+            annual turnover of approximately R90 million, where he has
+            held a directorship position for over a decade. His experience
+            includes strategic management, organisational leadership,
+            human resource development and business growth.
+          </p>
+
+
+          <p class="speaker-bio">
+            In 2020, he founded <strong>Made to WIN Academy</strong>,
+            a personal development and mentorship institution committed
+            to equipping individuals with practical tools for financial
+            intelligence, entrepreneurship, leadership, personal
+            effectiveness and wealth creation. In 2026 alone, more than
+            140 individuals participated in his Academy's programmes.
+          </p>
+
+
+          <p class="speaker-bio">
+            As an entrepreneur and property investor, Thapelo has
+            strategically invested in the student accommodation market.
+            Together with his family, he has built a real estate
+            portfolio valued at approximately R6 million, demonstrating
+            his practical understanding of asset acquisition, financial
+            leverage and long-term wealth creation.
+          </p>
+
+
+          <p class="speaker-bio">
+            He is a passionate advocate for multiple streams of income,
+            financial independence and generational wealth creation.
+            His teachings are distinguished by his ability to translate
+            complex financial and business concepts into practical
+            strategies accessible to ordinary people.
+          </p>
+
+
+          <p class="speaker-bio">
+            He is the author of
+            <strong>
+              <em>
+                Made to WIN – 9 Irrefutable Laws to Win the Money Game.
+              </em>
+            </strong>
+          </p>
+
+
+          <p class="speaker-bio">
+            His media experience includes five years as a motivational
+            contributor on Lesedi FM's <em>Thakgoha Breakfast Show</em>,
+            where he became popularly known as “Ntata Bashanyana”.
+            He also contributes to financial education through Lesedi
+            FM's Market Watch feature.
+          </p>
+
+
+          <p class="speaker-bio">
+            With a combined following of approximately 250,000 across
+            Facebook and TikTok, Thapelo has built an influential
+            digital platform through which he educates, inspires and
+            challenges individuals to pursue intentional living and
+            holistic success.
+          </p>
+
+
+          <p class="speaker-bio">
+            Thapelo's philosophy of success extends beyond financial
+            accumulation. He believes that true wealth encompasses
+            financial prosperity, physical well-being, strong family
+            relationships, spiritual growth and purposeful living.
+          </p>
+
+
+          <p class="speaker-bio">
+            His mission is not merely to motivate people, but to equip
+            them with the knowledge, mindset and practical strategies
+            necessary to transform their lives and build lasting legacies.
+          </p>
+
+
+          <p class="speaker-bio">
+            He is also the founder and Senior Pastor of
+            <strong>Expansion Life Ministries</strong>.
+            Thapelo is a husband and a father to two boys.
+          </p>
+
+
+          <h4 class="profile-section-title">
+            AREAS OF EXPERTISE
+          </h4>
+
+          <ul class="expertise-grid">
+            <li>Personal development and peak performance</li>
+            <li>Property investment and asset acquisition</li>
+            <li>Financial intelligence and wealth creation</li>
+            <li>Mindset transformation and personal discipline</li>
+            <li>Entrepreneurship and business strategy</li>
+            <li>Goal setting and strategic execution</li>
+            <li>Corporate leadership and organisational effectiveness</li>
+            <li>Holistic success and generational wealth</li>
+          </ul>
+
+
+          <div class="profile-links">
+
+            <a
+              href="https://www.thapelojonas.co.za"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              www.thapelojonas.co.za
+            </a>
+
+            <span>
+              <strong>Social Media:</strong>
+              Coach TJ – Thapelo Jonas
+            </span>
+
+          </div>
+
+        </div>
+
+      </article>
+
     </div>
-  </section>
 
 
-  <section class="tickets" id="tickets">
-    <div class="container">
-      <div class="section-heading"><div class="eyebrow">Secure your seat</div><h2>TICKETS & PACKAGES</h2><p>Early Bird tickets are sold out. Normal registration and VIP packages are now available.</p></div>
-      <div class="ticket-grid">
-        <article class="ticket-card"><h3>Early Bird</h3><div class="sold-out-small">SOLD OUT</div><p>Thank you for the incredible response. All Early Bird tickets have been sold.</p><ul><li>Early Bird Individual — Sold Out</li><li>Early Bird Pair — Sold Out</li></ul></article>
-        <article class="ticket-card featured"><h3>Normal Registration</h3><div class="ticket-price">From R400</div><ul><li>Individual: R400</li><li>Pair (2 people): R600</li><li>Group of 5: R1,250</li></ul><a class="btn btn-green" href="#register">REGISTER NORMAL</a></article>
-        <article class="ticket-card"><h3>VIP Registration</h3><div class="ticket-price">From R1,000</div><ul><li>VIP Individual: R1,000</li><li>VIP Pair (2 people): R1,800</li><li>VIP Group of 5: R4,500</li></ul><a class="btn btn-green" href="#register">REGISTER VIP</a></article>
-      </div>
-      <p class="ticket-note"><strong>Ticket allocation:</strong> Normal and VIP allocations are limited and subject to confirmation by MSM. Please contact the team to confirm availability before payment. Ticket packages and availability may be updated by the organiser.</p>
+    <!-- MORE SPEAKERS -->
+    <div class="loading-banner">
+
+      <h3>THE SPEAKER LINEUP IS GROWING!</h3>
+
+      <p>
+        Coach TJ (Thapelo Jonas) joins our growing speaker lineup.
+        More speakers will be announced soon. Stay connected for
+        further updates as we reveal the rest of the lineup.
+      </p>
+
     </div>
-  </section>
+
+  </div>
+</section>
 
 
-  <section class="registration" id="register">
-    <div class="container">
-      <div class="section-heading"><div class="eyebrow">Your next step</div><h2>REGISTER FOR THE EXTRAVAGANZA</h2><p>Early Bird tickets are sold out. Select an available Normal or VIP package to submit your registration enquiry via WhatsApp.</p></div>
-      <div class="register-layout">
-        <div class="info-card"><h3>Event Details</h3><p><strong>Date:</strong> Saturday, 16 January 2027</p><p><strong>Time:</strong> 08:00–18:00</p><p><strong>Location:</strong> Maseru, Lesotho</p><p><strong>Venue:</strong> To be announced</p><p><strong>Organiser:</strong> MSM Training Company & Counselling Services</p><p><strong>Contact:</strong> <a href="https://wa.me/26656506092">+266 5650 6092</a></p><hr><h3>Registration Reminder</h3><p>Submitting this form opens WhatsApp with your registration details. Your place is not confirmed until the MSM team confirms availability and payment arrangements.</p></div>
-        <div class="info-card"><form id="registrationForm"><label for="fullName">Full Name *</label><input id="fullName" name="fullName" required placeholder="Enter your full name"><label for="phone">Phone Number *</label><input id="phone" name="phone" required type="tel" placeholder="Your contact number"><label for="email">Email Address</label><input id="email" name="email" type="email" placeholder="name@example.com"><label for="ticketType">Ticket Package *</label><select id="ticketType" name="ticketType" required><option value="">Choose a ticket package</option><optgroup label="EARLY BIRD — SOLD OUT"><option disabled>Early Bird Individual — SOLD OUT</option><option disabled>Early Bird Pair — SOLD OUT</option></optgroup><optgroup label="NORMAL REGISTRATION"><option value="Normal Individual - R400">Normal Individual — R400</option><option value="Normal Pair (2 People) - R600">Normal Pair (2 People) — R600</option><option value="Normal Group of 5 - R1,250">Normal Group of 5 — R1,250</option></optgroup><optgroup label="VIP REGISTRATION"><option value="VIP Individual - R1,000">VIP Individual — R1,000</option><option value="VIP Pair (2 People) - R1,800">VIP Pair (2 People) — R1,800</option><option value="VIP Group of 5 - R4,500">VIP Group of 5 — R4,500</option></optgroup></select><label for="quantity">Number of packages *</label><input id="quantity" name="quantity" type="number" min="1" max="20" value="1" required><label for="notes">Additional Information</label><textarea id="notes" name="notes" placeholder="Names of additional attendees or any questions"></textarea><button class="btn btn-green" type="submit">SEND REGISTRATION VIA WHATSAPP</button><p class="form-note">This form does not reserve or automatically deduct tickets. Availability is confirmed by the MSM team.</p></form></div>
-      </div>
+<!-- TICKETS -->
+<section class="tickets" id="tickets">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Secure your seat</div>
+
+      <h2>TICKETS & PACKAGES</h2>
+
+      <p>
+        Early Bird tickets are sold out. Normal registration and VIP
+        packages are now available.
+      </p>
     </div>
-  </section>
 
 
-  <section class="sponsor" id="sponsorship">
-    <div class="container">
-      <div class="section-heading"><div class="eyebrow">Partner with purpose</div><h2>SPONSORSHIP OPPORTUNITIES</h2><p>Position your organisation in front of an audience focused on growth, development, empowerment and success.</p></div>
-      <div class="sponsor-grid">
-        <article class="sponsor-card"><h3>Corporate Sponsorship Table</h3><div class="sponsor-price">R8,000 per table</div><ul><li>10 VIP tickets</li><li>Company branding at the event</li><li>Display table to showcase your organisation</li><li>Opportunity to connect with attendees</li><li>Maximum of 5 sponsorship tables available</li></ul><a class="btn btn-green" href="https://wa.me/26656506092?text=Hello%20MSM%2C%20I%20am%20interested%20in%20the%20Success%20Extravaganza%20sponsorship%20opportunity.">ENQUIRE ABOUT SPONSORSHIP</a></article>
-        <article class="sponsor-card"><h3>Become a Partner</h3><p>Interested in supporting the 2027 Success Extravaganza or exploring a partnership opportunity? We would love to hear from your organisation.</p><p>Let's collaborate to create an impactful event and contribute to a culture of growth and success.</p><a class="btn btn-green" href="https://wa.me/26656506092?text=Hello%20MSM%2C%20I%20would%20like%20to%20discuss%20a%20partnership%20for%20the%202027%20Success%20Extravaganza.">DISCUSS A PARTNERSHIP</a></article>
-      </div>
+    <div class="ticket-grid">
+
+
+      <!-- EARLY BIRD SOLD OUT -->
+      <article class="ticket-card">
+
+        <h3>Early Bird</h3>
+
+        <div class="sold-out-small">
+          SOLD OUT
+        </div>
+
+        <p>
+          Thank you for the incredible response. All Early Bird
+          tickets have been sold.
+        </p>
+
+        <ul>
+          <li>Early Bird Individual — Sold Out</li>
+          <li>Early Bird Pair — Sold Out</li>
+        </ul>
+
+      </article>
+
+
+      <!-- NORMAL -->
+      <article class="ticket-card featured">
+
+        <h3>Normal Registration</h3>
+
+        <div class="ticket-price">
+          From R400
+        </div>
+
+        <ul>
+          <li>Individual: R400</li>
+          <li>Pair (2 people): R600</li>
+          <li>Group of 5: R1,250</li>
+        </ul>
+
+        <a class="btn btn-green" href="#register">
+          REGISTER NORMAL
+        </a>
+
+      </article>
+
+
+      <!-- VIP -->
+      <article class="ticket-card">
+
+        <h3>VIP Registration</h3>
+
+        <div class="ticket-price">
+          From R1,000
+        </div>
+
+        <ul>
+          <li>VIP Individual: R1,000</li>
+          <li>VIP Pair (2 people): R1,800</li>
+          <li>VIP Group of 5: R4,500</li>
+        </ul>
+
+        <a class="btn btn-green" href="#register">
+          REGISTER VIP
+        </a>
+
+      </article>
+
     </div>
-  </section>
 
-  <section id="venue"><div class="container"><div class="venue-box"><h2>MASERU, LESOTHO</h2><p><strong>16 January 2027 · 08:00–18:00</strong></p><p>Venue announcement coming soon. Stay connected with MSM for the official venue update.</p><a class="btn btn-gold" href="https://wa.me/26656506092">CONTACT MSM</a></div></div></section>
+
+    <p class="ticket-note">
+      <strong>Ticket allocation:</strong> Normal and VIP allocations
+      are limited and subject to confirmation by MSM. Please contact
+      the team to confirm availability before payment. Ticket packages
+      and availability may be updated by the organiser.
+    </p>
+
+  </div>
+</section>
+
+<!-- REGISTRATION -->
+<section class="registration" id="register">
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div class="eyebrow">Your next step</div>
+
+      <h2>REGISTER FOR THE EXTRAVAGANZA</h2>
+
+      <p>
+        Early Bird tickets are sold out. Select an available Normal
+        or VIP package to submit your registration enquiry via WhatsApp.
+      </p>
+
+    </div>
+
+
+    <div class="register-layout">
+
+
+      <!-- EVENT DETAILS -->
+      <div class="info-card">
+
+        <h3>Event Details</h3>
+
+        <p>
+          <strong>Date:</strong>
+          Saturday, 16 January 2027
+        </p>
+
+        <p>
+          <strong>Time:</strong>
+          08:00–18:00
+        </p>
+
+        <p>
+          <strong>Location:</strong>
+          Maseru, Lesotho
+        </p>
+
+        <p>
+          <strong>Venue:</strong>
+          To be announced
+        </p>
+
+        <p>
+          <strong>Organiser:</strong>
+          MSM Training Company & Counselling Services
+        </p>
+
+        <p>
+          <strong>Contact:</strong>
+          <a href="https://wa.me/26656506092">
+            +266 5650 6092
+          </a>
+        </p>
+
+        <hr>
+
+        <h3>Registration Reminder</h3>
+
+        <p>
+          Submitting this form opens WhatsApp with your registration
+          details. Your place is not confirmed until the MSM team
+          confirms availability and payment arrangements.
+        </p>
+
+      </div>
+
+
+      <!-- REGISTRATION FORM -->
+      <div class="info-card">
+
+        <form id="registrationForm">
+
+          <label for="fullName">
+            Full Name *
+          </label>
+
+          <input
+            id="fullName"
+            name="fullName"
+            required
+            placeholder="Enter your full name"
+          >
+
+
+          <label for="phone">
+            Phone Number *
+          </label>
+
+          <input
+            id="phone"
+            name="phone"
+            required
+            type="tel"
+            placeholder="Your contact number"
+          >
+
+
+          <label for="email">
+            Email Address
+          </label>
+
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="name@example.com"
+          >
+
+
+          <label for="ticketType">
+            Ticket Package *
+          </label>
+
+          <select id="ticketType" name="ticketType" required>
+
+            <option value="">
+              Choose a ticket package
+            </option>
+
+            <optgroup label="EARLY BIRD — SOLD OUT">
+
+              <option disabled>
+                Early Bird Individual — SOLD OUT
+              </option>
+
+              <option disabled>
+                Early Bird Pair — SOLD OUT
+              </option>
+
+            </optgroup>
+
+
+            <optgroup label="NORMAL REGISTRATION">
+
+              <option value="Normal Individual - R400">
+                Normal Individual — R400
+              </option>
+
+              <option value="Normal Pair (2 People) - R600">
+                Normal Pair (2 People) — R600
+              </option>
+
+              <option value="Normal Group of 5 - R1,250">
+                Normal Group of 5 — R1,250
+              </option>
+
+            </optgroup>
+
+
+            <optgroup label="VIP REGISTRATION">
+
+              <option value="VIP Individual - R1,000">
+                VIP Individual — R1,000
+              </option>
+
+              <option value="VIP Pair (2 People) - R1,800">
+                VIP Pair (2 People) — R1,800
+              </option>
+
+              <option value="VIP Group of 5 - R4,500">
+                VIP Group of 5 — R4,500
+              </option>
+
+            </optgroup>
+
+          </select>
+
+
+          <label for="quantity">
+            Number of packages *
+          </label>
+
+          <input
+            id="quantity"
+            name="quantity"
+            type="number"
+            min="1"
+            max="20"
+            value="1"
+            required
+          >
+
+
+          <label for="notes">
+            Additional Information
+          </label>
+
+          <textarea
+            id="notes"
+            name="notes"
+            placeholder="Names of additional attendees or any questions"
+          ></textarea>
+
+
+          <button
+            class="btn btn-green"
+            type="submit"
+          >
+            SEND REGISTRATION VIA WHATSAPP
+          </button>
+
+
+          <p class="form-note">
+            This form does not reserve or automatically deduct tickets.
+            Availability is confirmed by the MSM team.
+          </p>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- SPONSORSHIP -->
+<section class="sponsor" id="sponsorship">
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div class="eyebrow">Partner with purpose</div>
+
+      <h2>SPONSORSHIP OPPORTUNITIES</h2>
+
+      <p>
+        Position your organisation in front of an audience focused
+        on growth, development, empowerment and success.
+      </p>
+
+    </div>
+
+
+    <div class="sponsor-grid">
+
+
+      <!-- CORPORATE SPONSORSHIP -->
+      <article class="sponsor-card">
+
+        <h3>Corporate Sponsorship Table</h3>
+
+        <div class="sponsor-price">
+          R8,000 per table
+        </div>
+
+        <ul>
+          <li>10 VIP tickets</li>
+          <li>Company branding at the event</li>
+          <li>Display table to showcase your organisation</li>
+          <li>Opportunity to connect with attendees</li>
+          <li>Maximum of 5 sponsorship tables available</li>
+        </ul>
+
+        <a
+          class="btn btn-green"
+          href="https://wa.me/26656506092?text=Hello%20MSM%2C%20I%20am%20interested%20in%20the%20Success%20Extravaganza%20sponsorship%20opportunity."
+        >
+          ENQUIRE ABOUT SPONSORSHIP
+        </a>
+
+      </article>
+
+
+      <!-- PARTNERSHIP -->
+      <article class="sponsor-card">
+
+        <h3>Become a Partner</h3>
+
+        <p>
+          Interested in supporting the 2027 Success Extravaganza
+          or exploring a partnership opportunity? We would love
+          to hear from your organisation.
+        </p>
+
+        <p>
+          Let's collaborate to create an impactful event and
+          contribute to a culture of growth and success.
+        </p>
+
+        <a
+          class="btn btn-green"
+          href="https://wa.me/26656506092?text=Hello%20MSM%2C%20I%20would%20like%20to%20discuss%20a%20partnership%20for%20the%202027%20Success%20Extravaganza."
+        >
+          DISCUSS A PARTNERSHIP
+        </a>
+
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- VENUE -->
+<section id="venue">
+  <div class="container">
+
+    <div class="venue-box">
+
+      <h2>MASERU, LESOTHO</h2>
+
+      <p>
+        <strong>
+          16 January 2027 · 08:00–18:00
+        </strong>
+      </p>
+
+      <p>
+        Venue announcement coming soon. Stay connected with MSM
+        for the official venue update.
+      </p>
+
+      <a
+        class="btn btn-gold"
+        href="https://wa.me/26656506092"
+      >
+        CONTACT MSM
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
 </main>
 
-<footer><div class="container"><h3>MSM TRAINING COMPANY & COUNSELLING SERVICES</h3><p><strong>SUCCESS IS A CHOICE!</strong></p><div class="footer-links"><a href="#home">Home</a><a href="#speakers">Speakers</a><a href="#tickets">Tickets</a><a href="#register">Register</a><a href="#sponsorship">Sponsorship</a></div><p>WhatsApp: <a href="https://wa.me/26656506092">+266 5650 6092</a></p><small>© <span id="year"></span> MSM Training Company. All rights reserved.</small></div></footer>
-<a class="whatsapp-float" href="https://wa.me/26656506092?text=Hello%20MSM%2C%20I%20would%20like%20to%20enquire%20about%20the%202027%20Success%20Extravaganza." target="_blank" rel="noopener">WhatsApp MSM</a>
+
+
+<!-- FOOTER -->
+<footer>
+
+  <div class="container">
+
+    <h3>
+      MSM TRAINING COMPANY & COUNSELLING SERVICES
+    </h3>
+
+    <p>
+      <strong>SUCCESS IS A CHOICE!</strong>
+    </p>
+
+
+    <div class="footer-links">
+
+      <a href="#home">Home</a>
+
+      <a href="#speakers">Speakers</a>
+
+      <a href="#tickets">Tickets</a>
+
+      <a href="#register">Register</a>
+
+      <a href="#sponsorship">Sponsorship</a>
+
+    </div>
+
+
+    <p>
+      WhatsApp:
+      <a href="https://wa.me/26656506092">
+        +266 5650 6092
+      </a>
+    </p>
+
+
+    <small>
+      © <span id="year"></span>
+      MSM Training Company. All rights reserved.
+    </small>
+
+  </div>
+
+</footer>
+
+
+
+<!-- FLOATING WHATSAPP -->
+<a
+  class="whatsapp-float"
+  href="https://wa.me/26656506092?text=Hello%20MSM%2C%20I%20would%20like%20to%20enquire%20about%20the%202027%20Success%20Extravaganza."
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  WhatsApp MSM
+</a>
+
+
+
+<!-- JAVASCRIPT -->
 <script>
-  // Countdown to the event. Local browser time is used for the countdown display.
-  const eventDate = new Date('2027-01-16T08:00:00+02:00');
-  function updateCountdown() {
-    const now = new Date();
-    let remaining = Math.max(0, eventDate - now);
-    const days = Math.floor(remaining / 86400000); remaining %= 86400000;
-    const hours = Math.floor(remaining / 3600000); remaining %= 3600000;
-    const minutes = Math.floor(remaining / 60000); remaining %= 60000;
-    const seconds = Math.floor(remaining / 1000);
-    document.getElementById('days').textContent = days;
-    document.getElementById('hours').textContent = String(hours).padStart(2,'0');
-    document.getElementById('minutes').textContent = String(minutes).padStart(2,'0');
-    document.getElementById('seconds').textContent = String(seconds).padStart(2,'0');
+
+
+/* =====================================
+   EVENT COUNTDOWN
+===================================== */
+
+const eventDate = new Date('2027-01-16T08:00:00+02:00');
+
+
+function updateCountdown() {
+
+  const now = new Date();
+
+  let remaining = Math.max(0, eventDate - now);
+
+
+  const days = Math.floor(remaining / 86400000);
+
+  remaining %= 86400000;
+
+
+  const hours = Math.floor(remaining / 3600000);
+
+  remaining %= 3600000;
+
+
+  const minutes = Math.floor(remaining / 60000);
+
+  remaining %= 60000;
+
+
+  const seconds = Math.floor(remaining / 1000);
+
+
+  document.getElementById('days').textContent = days;
+
+
+  document.getElementById('hours').textContent =
+    String(hours).padStart(2, '0');
+
+
+  document.getElementById('minutes').textContent =
+    String(minutes).padStart(2, '0');
+
+
+  document.getElementById('seconds').textContent =
+    String(seconds).padStart(2, '0');
+
+
+  if (now >= eventDate) {
+
+    document.getElementById('days').textContent = '0';
+
+    document.getElementById('hours').textContent = '00';
+
+    document.getElementById('minutes').textContent = '00';
+
+    document.getElementById('seconds').textContent = '00';
+
   }
-  updateCountdown(); setInterval(updateCountdown,1000);
-  document.getElementById('year').textContent = new Date().getFullYear();
-  document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));
-  document.querySelectorAll('#mainNav a').forEach(link=>link.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));
-  document.getElementById('registrationForm').addEventListener('submit',function(e){
-    e.preventDefault();
-    const fullName = document.getElementById('fullName').value.trim();
-    const phone = document.getElementById('phone').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const ticket = document.getElementById('ticketType').value;
-    const quantity = document.getElementById('quantity').value;
-    const notes = document.getElementById('notes').value.trim();
-    if(!ticket){ alert('Please select an available Normal or VIP package. Early Bird tickets are sold out.'); return; }
-    const message = `2027 MSM SUCCESS EXTRAVAGANZA REGISTRATION%0A%0AName: ${encodeURIComponent(fullName)}%0APhone: ${encodeURIComponent(phone)}%0AEmail: ${encodeURIComponent(email || 'Not provided')}%0ATicket package: ${encodeURIComponent(ticket)}%0AQuantity: ${encodeURIComponent(quantity)}%0AAdditional information: ${encodeURIComponent(notes || 'None')}%0A%0AEvent: 16 January 2027, 08:00–18:00, Maseru, Lesotho`;
-    window.open(`https://wa.me/26656506092?text=${message}`,'_blank');
+
+}
+
+
+updateCountdown();
+
+setInterval(updateCountdown, 1000);
+
+
+
+/* =====================================
+   COPYRIGHT YEAR
+===================================== */
+
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+
+
+
+/* =====================================
+   MOBILE NAVIGATION
+===================================== */
+
+const menuToggle = document.getElementById('menuToggle');
+
+const mainNav = document.getElementById('mainNav');
+
+
+menuToggle.addEventListener('click', function() {
+
+  mainNav.classList.toggle('open');
+
+});
+
+
+document.querySelectorAll('#mainNav a').forEach(function(link) {
+
+  link.addEventListener('click', function() {
+
+    mainNav.classList.remove('open');
+
   });
+
+});
+
+
+
+/* =====================================
+   REGISTRATION FORM / WHATSAPP
+===================================== */
+
+document
+  .getElementById('registrationForm')
+  .addEventListener('submit', function(e) {
+
+    e.preventDefault();
+
+
+    const fullName =
+      document.getElementById('fullName').value.trim();
+
+
+    const phone =
+      document.getElementById('phone').value.trim();
+
+
+    const email =
+      document.getElementById('email').value.trim();
+
+
+    const ticket =
+      document.getElementById('ticketType').value;
+
+
+    const quantity =
+      document.getElementById('quantity').value;
+
+
+    const notes =
+      document.getElementById('notes').value.trim();
+
+
+
+    if (!ticket) {
+
+      alert(
+        'Please select an available Normal or VIP package. Early Bird tickets are sold out.'
+      );
+
+      return;
+
+    }
+
+
+
+    const message =
+
+      `2027 MSM SUCCESS EXTRAVAGANZA REGISTRATION\n\n` +
+
+      `Name: ${fullName}\n` +
+
+      `Phone: ${phone}\n` +
+
+      `Email: ${email || 'Not provided'}\n` +
+
+      `Ticket package: ${ticket}\n` +
+
+      `Number of packages: ${quantity}\n` +
+
+      `Additional information: ${notes || 'None'}\n\n` +
+
+      `Event: 16 January 2027\n` +
+
+      `Time: 08:00–18:00\n` +
+
+      `Location: Maseru, Lesotho`;
+
+
+
+    const whatsappURL =
+
+      `https://wa.me/26656506092?text=` +
+
+      encodeURIComponent(message);
+
+
+
+    window.open(whatsappURL, '_blank');
+
+  });
+
+
 </script>
+
 </body>
-</html>
+</html>  
